@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anusha | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Kalam:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition">
+        <!-- A doodle face for the loader -->
+        <svg width="150" height="150" viewBox="0 0 100 100" class="doodle-loader">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="10 5"
+                class="doodle-spin" />
+            <path d="M 30 40 Q 35 30 40 40 M 60 40 Q 65 30 70 40" fill="none" stroke="#fff" stroke-width="4"
+                stroke-linecap="round" />
+            <path d="M 35 65 Q 50 80 65 65" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+        </svg>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"><a href="#hero" style="text-decoration:none; color:inherit;">Anusha</a></div>
+        <div class="nav-links">
+            <a href="#about">about</a>
+            <a href="#skills">skills</a>
+            <a href="#projects">projects</a>
+            <a href="#awards">awards</a>
+        </div>
+        <div class="nav-actions">
+            <a href="#contact" class="btn-primary">get started</a>
+        </div>
+    </nav>
+
+    <!-- Slide Container for Snapping -->
+    <main class="slide-container">
+
+        <!-- Slide 1: Hero Section -->
+        <section id="hero" class="hero slide">
+            <div class="hero-text-container">
+                <h1 class="hero-title">
+                    HI, I'M <span class="marker-text">ANUSHA
+                        <svg class="marker-circle doodle-draw" viewBox="0 0 200 60" preserveAspectRatio="none">
+                            <path d="M10,30 Q50,5 100,10 T190,25 Q195,45 150,50 T20,40 Z" fill="none" stroke="#d95a2b"
+                                stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </h1>
+                <p class="hero-subtitle">
+                    A curious learner who believes that life is about growth, not perfection.<br> I enjoy learning new
+                    things, improving my skills step by step,<br> and understanding how knowledge shapes both personal
+                    and professional development.<br> I value curiosity, consistency, and self-improvement, and I believe
+                    true learning comes from experience, reflection, and continuous effort.
+                </p>
+                <!-- Doodle arrows -->
+                <svg class="doodle-arrow" viewBox="0 0 100 100"
+                    style="position:absolute; right:-40px; top:-20px; width:120px; height:120px; z-index: 0;">
+                    <path class="doodle-draw-infinite" d="M10,90 Q50,10 90,50 L70,50 M90,50 L90,30" fill="none"
+                        stroke="#d95a2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+
+
+        </section>
+
+        <!-- Slide 2: Massive Text Section -->
+        <section id="massive" class="massive-text-section slide">
+            <div class="massive-container">
+                <div class="floating-eyes doodle-wiggle">
+                    <svg width="120" height="80" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="35" cy="40" rx="30" ry="38" fill="#fff" stroke="#000" stroke-width="4" />
+                        <ellipse cx="85" cy="40" rx="30" ry="38" fill="#fff" stroke="#000" stroke-width="4" />
+                        <circle cx="25" cy="45" r="10" fill="#000" />
+                        <circle cx="75" cy="45" r="10" fill="#000" />
+                    </svg>
+                </div>
+                <!-- Doodle Star -->
+                <svg class="doodle-star doodle-spin" viewBox="0 0 100 100"
+                    style="position:absolute; top:20%; right:20%; width:150px; height:150px; z-index:5;">
+                    <path d="M50,10 L60,40 L90,50 L60,60 L50,90 L40,60 L10,50 L40,40 Z" fill="none" stroke="#d95a2b"
+                        stroke-width="6" stroke-linejoin="round" />
+                </svg>
+
+                <div class="massive-word">
+                    <span class="letter l-A1">A</span>
+                    <span class="letter l-N">N</span>
+                    <span class="letter l-U orange-text">U</span>
+                    <span class="letter l-S">S</span>
+                    <span class="letter l-H">H</span>
+                    <span class="letter l-A2">A</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: About -->
+        <section id="about" class="details-section slide">
+            <div class="content-block">
+                <h2 class="block-title">Education
+                    <!-- Doodle squiggle over dot -->
+                    <span class="dot" style="position:relative;">.
+                        <svg class="doodle-squiggle" viewBox="0 0 50 50"
+                            style="position:absolute; top:-40px; left:-15px; width:80px; height:80px; z-index:5;">
+                            <path class="doodle-draw-infinite" d="M10,10 Q25,30 40,10" fill="none" stroke="#d95a2b"
+                                stroke-width="6" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </h2>
+                <div class="block-item glass-doodle">
+                    <h3>B.Tech in Computer Science and Technology</h3>
+                    <p class="subtitle">Sri Indu College of Engineering and Technology</p>
+                    <p class="date">08/2024 – 08/2028 | Hyderabad, India</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Skills -->
+        <section id="skills" class="details-section dark-bg slide">
+            <div class="content-block">
+                <h2 class="block-title">Skills<span class="dot orange-text">.</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-item doodle-box">
+                        <h4>Languages</h4>
+                        <p>Python, Java, JavaScript, SQL, Tableau</p>
+                    </div>
+                    <div class="skill-item doodle-box">
+                        <h4>Frontend</h4>
+                        <p>HTML5, CSS3, REACT</p>
+                    </div>
+                    <div class="skill-item doodle-box">
+                        <h4>Backend & Tools</h4>
+                        <p>Node.js, Git, MySQL</p>
+                    </div>
+                    <div class="skill-item doodle-box">
+                        <h4>Concepts</h4>
+                        <p>Data Structures, Algorithms, DBMS, OS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Projects -->
+        <section id="projects" class="details-section slide">
+            <div class="content-block">
+                <h2 class="block-title">Projects<span class="dot">.</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card doodle-card">
+                        <h3>HyperGuard Ai</h3>
+                        <p class="tech">Python, ML, Streamlit</p>
+                        <p class="desc">Developed an AI-based system for hypertension stage prediction and risk
+                            analysis.</p>
+                    </div>
+                    <div class="project-card doodle-card">
+                        <h3>Resume Analyzer</h3>
+                        <p class="tech">Python, NLP</p>
+                        <p class="desc">Built an NLP-based system to analyze resumes and suggest improvements.</p>
+                    </div>
+                    <div class="project-card doodle-card">
+                        <h3>Customer Support Agent</h3>
+                        <p class="tech">HTML, CSS, JS, Python Flask</p>
+                        <p class="desc">Developed an Agent that remembers and recalls,store each issue,fastrustion level
+                            and etc.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Awards -->
+        <section id="awards" class="details-section dark-bg slide">
+            <div class="content-block">
+                <h2 class="block-title">Awards & Certificates<span class="dot orange-text">.</span></h2>
+                <div class="awards-flex">
+                    <div class="award-list doodle-list">
+                        <h4>Awards</h4>
+                        <ul>
+                            <li>Completed IBM Internship Program.</li>
+                            <li>Participated in Tech Savishkaar 4.0 Hackathon.</li>
+                            <li>Participated in IGNITE 24hrs Hackathon.</li>
+                            <li>Participated in Devonate Hackathon.</li>
+                        </ul>
+                    </div>
+                    <div class="award-list doodle-list">
+                        <h4>Certificates</h4>
+                        <ul>
+                            <li>IBM Internship Completion Certificate.</li>
+                            <li>Participation Certificate in Tech Savishkaar 4.0.</li>
+                            <li>Participation Certificate in IGNITE 24hrs Hackathon.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Contact -->
+        <footer id="contact" class="slide" style="display:flex; flex-direction:column; justify-content:center;">
+            <h2 class="footer-title">LET'S WORK <span class="orange-text">TOGETHER</span>
+                <svg viewBox="0 0 100 50" style="width:200px; vertical-align:middle;">
+                    <path class="doodle-draw-infinite" d="M10,25 Q30,10 50,25 T90,25" fill="none" stroke="#d95a2b"
+                        stroke-width="6" stroke-linecap="round" />
+                </svg>
+            </h2>
+            <div class="contact-info">
+                <p>kurvanusha01@gmail.com</p>
+                <p>Hyderabad, India</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/Anushakurva" target="_blank" class="doodle-btn">GitHub</a>
+                <a href="https://www.linkedin.com/in/anusha-b486b832b" target="_blank" class="doodle-btn">LinkedIn</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
